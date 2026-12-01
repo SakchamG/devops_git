@@ -1,13 +1,13 @@
-# Hi there 👋, I'm [Your Name]!
+# Hi there 👋, I'm Sakcham Gupta!
 
-### [Your Role / Title, e.g., Full-Stack Developer | Student | Open-Source Enthusiast]
+### FSD
 
 Welcome to my GitHub profile! I am passionate about building [mention what you build, e.g., web applications, machine learning models, mobile apps] and solving real-world problems with code.
 
 ---
 
 ### 🚀 About Me
-- 🔭 I’m currently working on **[Project Name or Goal]**
+- 🔭 I’m currently working on **my self**
 - 🌱 I’m currently learning **[Technologies or Skills you are learning]**
 - 👯 I’m looking to collaborate on **[Open-source projects, hackathons, etc.]**
 - 💬 Ask me about **[Your main areas of expertise]**
